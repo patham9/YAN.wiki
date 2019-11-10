@@ -97,6 +97,7 @@ def parse_narsese(narsese):
 
 parse_narsese("<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>")
 
+Output:
 Narsese:		<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>
 Minimal Narsese:	 (  (  ( $sth :  ( &  ( ' furry meowing )  animal )  )  ;  ( a : b )  )  $  ( $sth :  ( ' good )  )  )                                        
 Tokens:			( ( ( $sth : ( & ( ' furry meowing ) animal ) ) ; ( a : b ) ) $ ( $sth : ( ' good ) ) )
