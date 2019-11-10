@@ -1,7 +1,7 @@
 The Narsese parser has been finished as a prototype in Python, the C implementation will be built from it:
 
 ```
-#YAN parser: Narsese string -> preprocess() -> MinimalNarsese string -> tokenize() -> tokens -> prefix_transform() -> tokens in S expression order -> build_binary_tree -> binary tree encoded in array
+#YAN parse_narsese: Narsese string -> preprocess() -> MinimalNarsese string -> tokenize() -> tokens -> prefix_transform() -> tokens in S expression order -> build_binary_tree() -> binary tree encoded in array
 
 def preprocess(narsese):
     #replace commans with spaces, and the multi-char copula with single-char representations: --> with :, =/> with $, &/ with ,, &| with ;, and the ExtSet/IntSet as a copula representation: [ with (', { with (", also "<" to "(" and ">" to ")"
