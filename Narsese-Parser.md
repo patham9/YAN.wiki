@@ -18,7 +18,9 @@ Compared to both:
 + Only operators in infix order demand token lookahead, if they are in prefix order in the input, it is detected and there won't even be a lookahead. This means in this case, the complete parse happens in a single go-through, scanning the tokens from left to right while building the binary tree.
 
 ## Performance
-Average parsing speed for parsing "<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>" as tested on November 30:
+Average parsing speed for parsing 
+"<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>"
+, tested on November 30 with i7 laptop:
 
 2.7us in YAN
 
