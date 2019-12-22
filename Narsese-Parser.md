@@ -19,10 +19,15 @@ Compared to both:
 
 ## Performance
 Average parsing speed for parsing "<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>" as tested on November 30:
+
 2.7us in YAN
+
 15.4us in OpenNARS
+
 80us in ALANN
 
 ## Prototype
+
 see https://github.com/patham9/YAN/blob/master/src/Encode.c for the current implementation.
+
 The original parser implementation prototype in Python, for completeness: https://gist.github.com/patham9/6cf8173a0b631a3a3a960d1573d3a4ca
