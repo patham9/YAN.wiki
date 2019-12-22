@@ -19,8 +19,10 @@ Compared to both:
 
 ## Performance
 Average parsing speed for parsing 
+
 "<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>"
-, tested on November 30 with i7 laptop:
+
+tested on November 30 with i7 laptop:
 
 2.7us in YAN
 
