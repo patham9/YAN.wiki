@@ -1,9 +1,9 @@
 ## Approach
 
-This Narsese parser, instead of a general grammar based parsing approach, parses by first transforming the Narsese into S-expression format:
+This Narsese parser, instead of a general grammar based parsing approach, parses by first transforming the Narsese into S-expression format and then building a binary tree:
 1. First the Narsese is preprocessed, so that it can be tokenized with space separation.
 2. Then the token order is changed such that the operators in infix order appear in prefix order.
-3. Then a binary tree, encoded as an array is constructed from left to right.
+3. Then a binary tree, encoded as an array is constructed from left to right in a single go through.
 
 Compared to OpenNARS parser:
 + The parser supports copulas to appear in infix order.
@@ -15,6 +15,7 @@ Compared to ALANN parser:
 
 Compared to both:
 + The parser encodes compound terms as an array, allowing for unmatched efficiency in processing compounds for inference.
++ Only operators in infix order demand token lookahead, if they are in prefix order in the input, it is detected and there won't even be a lookahead happening. This means in this case, the parse happens in a single go-through, scanning the tokens from left to right while building the binary tree.
 
 ## Performance
 Average parsing speed for parsing "<(<$sth --> (&,[furry,meowing],animal)> &| <a --> b>) =/> <$sth --> [good]>>" as tested on November 30:
