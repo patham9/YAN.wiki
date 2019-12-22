@@ -28,6 +28,6 @@ Average parsing speed for parsing "<(<$sth --> (&,[furry,meowing],animal)> &| <a
 
 ## Prototype
 
-see https://github.com/patham9/YAN/blob/master/src/Encode.c for the current implementation.
+See https://github.com/patham9/YAN/blob/master/src/Encode.c for the current implementation.
 
 The original parser implementation prototype in Python, for completeness: https://gist.github.com/patham9/6cf8173a0b631a3a3a960d1573d3a4ca
