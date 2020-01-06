@@ -11,3 +11,4 @@ PRIMARY TODO:
 SECONDARY TODO:
 - Code cleanup: move the print methods to proper places, remove legacy debug fields from ANSNA heritage, print the terms instead.
 - Complete NAL implementation to become a full OpenNARS alternative.
+- Create a Wiki for MSC, and a wiki for YAN describing how MSC was extended to a full NAL reasoner / NARS.
