@@ -1,6 +1,6 @@
 YAN is designed to be very effective in real time reasoning and control tasks, and will be used for robotic applications as well.
 
-The core architecture here follows the idea that combining Convolutional Neural Network based trackers with NARS allows to combine key state-of-the-art advances from both the Reasoning and Neural Network domain, the picture is quite simple:
+The core architecture here follows the idea that combining Convolutional Neural Network based trackers with NARS allows to combine key state-of-the-art advances from both the Reasoning and Deep Learning domain, the picture is quite simple:
 
 ![YAN Agent](https://user-images.githubusercontent.com/8284677/73588683-fa7c8f00-44c3-11ea-92df-5d5a8df032e8.png)
 
