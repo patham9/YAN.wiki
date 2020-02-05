@@ -37,4 +37,4 @@ Average answer confidence = 0.5493703333333333
 Combined loss = 91.77824211111111
 ```
 
-Note: successful tests without metrics are not printed, but when they fail they would appear.
+Note: successful tests without metrics are not printed, but if they fail they would appear.
