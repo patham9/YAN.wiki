@@ -1,11 +1,12 @@
 Current state, master:
-
+```
 python3.6 evaluation.py 
 <<YAN Follow test successful goods=555 bads=55 ratio=0.909836
 
 System tests successful!
 
 Q&A metrics for test ./examples/nal/example1.nal
+
 Average answer time = 17.0
 Average answer confidence = 0.295727
 Combined loss = 11.972641
@@ -33,3 +34,4 @@ Q&A metrics global
 Average answer time = 203.66666666666666
 Average answer confidence = 0.5493703333333333
 Combined loss = 91.77824211111111
+```
