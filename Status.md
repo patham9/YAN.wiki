@@ -9,5 +9,5 @@ TODO:
 Procedure learning examples are run as well, and the output performance appened to the generated evaluation report.
 
 - First release
-- Complete NAL implementation to become a full OpenNARS alternative, carefully adding rules which make sense.
-- Create a Wiki for MSC, and a wiki for YAN describing how MSC was extended to a full NAL reasoner / NARS.
+- Add more NAL features where possible without hampering ability.
+- Create a Wiki for MSC, and a wiki for YAN.
