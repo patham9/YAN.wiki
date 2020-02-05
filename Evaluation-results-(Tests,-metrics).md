@@ -1,4 +1,5 @@
 Current state, master:
+
 ```
 python3.6 evaluation.py 
 <<YAN Follow test successful goods=555 bads=55 ratio=0.909836
@@ -35,3 +36,5 @@ Average answer time = 203.66666666666666
 Average answer confidence = 0.5493703333333333
 Combined loss = 91.77824211111111
 ```
+
+Note: successful tests without metrics are not printed, but when they fail they would appear.
