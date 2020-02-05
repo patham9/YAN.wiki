@@ -9,5 +9,5 @@ TODO:
 Procedure learning examples are run as well, and the output performance appened to the generated evaluation report.
 
 - First release
-- Add more NAL features where possible without hampering ability.
+- Add more NAL features where possible without making the system worse.
 - Create a Wiki for MSC, and a wiki for YAN.
