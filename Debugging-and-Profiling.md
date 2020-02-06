@@ -27,6 +27,7 @@ Each sample counts as 0.01 seconds.
  18.52      0.18     0.05    15086     0.00     0.01  Memory_addEvent
   7.41      0.20     0.02 17221989     0.00     0.00  Event_Equal
   7.41      0.22     0.02    15513     0.00     0.02  RuleTable_Apply
+  3.70      0.23     0.01  1308239     0.00     0.00  Term_ExtractSubterm
 ```
 
 ## Debugging:
