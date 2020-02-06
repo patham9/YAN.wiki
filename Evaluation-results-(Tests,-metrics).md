@@ -35,6 +35,13 @@ Q&A metrics global
 Average answer time = 203.66666666666666
 Average answer confidence = 0.5493703333333333
 Combined loss = 91.77824211111111
+
+Now running procedure learning examples for 10K iterations each:
+Pong metrics: Hits=430 misses=153 ratio=0.737564 time=29657
+Pong2 metrics: Hits=178 misses=168 ratio=0.514451 time=15024
+Alien metrics: shots=1598 hits=1360 ratio=0.851064 time=16352
+
+Procedure learning metrics done
 ```
 
 Note: successful tests without metrics are not printed, but if they fail they would appear.
