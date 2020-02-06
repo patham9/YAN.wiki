@@ -30,6 +30,16 @@ Each sample counts as 0.01 seconds.
   3.70      0.23     0.01  1308239     0.00     0.00  Term_ExtractSubterm
 ```
 
+
+## Code Coverage:
+
+```
+./build.sh --coverage
+now run YAN tests, and after it's done:
+gcov filename.c
+```
+now look at filename.c.gcov
+
 ## Debugging:
 
 ```
