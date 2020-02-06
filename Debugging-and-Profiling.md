@@ -16,5 +16,5 @@ run args
 ```
 if for some reason there is a segfault, type the following to print the stacktrace:
 ```
-backtracke
+backtrace
 ```
