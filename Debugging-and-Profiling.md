@@ -1,4 +1,4 @@
-Profiling:
+## Profiling:
 
 ```
 ./build.sh -pg
@@ -6,7 +6,30 @@ now run YAN, and after it's done:
 gprof YAN gmon.out > analysis.txt
 ```
 
-Debugging:
+Profiling can significantly help to increase performance.
+For instance, term comparison via for loop versus memcmp revealed:
+
+```
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 49.18      0.30     0.30 70549890     0.00     0.00  Term_Equal
+ 26.23      0.46     0.16    15086     0.01     0.04  Memory_addEvent
+  6.56      0.50     0.04 17221989     0.00     0.00  Event_Equal
+  4.92      0.53     0.03  1308239     0.00     0.00  Term_ExtractSubterm
+  3.28      0.55     0.02    15513     0.00     0.04  RuleTable_Apply
+```
+```
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 48.15      0.13     0.13 70549890     0.00     0.00  Term_Equal
+ 18.52      0.18     0.05    15086     0.00     0.01  Memory_addEvent
+  7.41      0.20     0.02 17221989     0.00     0.00  Event_Equal
+  7.41      0.22     0.02    15513     0.00     0.02  RuleTable_Apply
+```
+
+## Debugging:
 
 ```
 ./build.sh
