@@ -7,9 +7,9 @@ python3.6 evaluation.py
 System tests successful!
 
 Q&A metrics for test ./examples/nal/example1.nal
-Average answer time = 17.0
+Average answer time = 15.0
 Average answer confidence = 0.295727
-Combined loss = 11.972641
+Combined loss = 10.564094999999998
 
 Narsese integration tests successful!
 
@@ -19,21 +19,21 @@ Average answer confidence = 0.9
 Combined loss = 0.9999999999999998
 
 Q&A metrics for test ./examples/english/story2.english
-Average answer time = 536.5
+Average answer time = 520.5
 Average answer confidence = 0.4897865
-Combined loss = 273.72954275
+Combined loss = 265.56612674999997
 
 Q&A metrics for test ./examples/english/story1.english
-Average answer time = 61.5
+Average answer time = 30.0
 Average answer confidence = 0.560461
-Combined loss = 27.0316485
+Combined loss = 13.18617
 
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 203.83333333333334
+Average answer time = 187.66666666666666
 Average answer confidence = 0.5493703333333334
-Combined loss = 91.85334705555555
+Combined loss = 84.56816744444443
 
 Now running procedure learning examples for 10K iterations each:
 Pong metrics: Hits=430 misses=153 ratio=0.737564 time=29657
