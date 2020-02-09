@@ -6,41 +6,46 @@ python3.6 evaluation.py
 
 System tests successful!
 
-Q&A metrics for test ./examples/nal/example1.nal
-Average answer time = 15.0
-Average answer confidence = 0.295727
-Combined loss = 10.564094999999998
+Now running Q&A experiments:
+
+Q&A stress test results for test ./examples/nal/example1.nal
+Total questions = 20.0
+Correctly answered ones = 7.0
+Answer ratio = 2.857142857142857
 
 Narsese integration tests successful!
-
-Q&A metrics for test ./examples/english/story1.english
-Average answer time = 30.0
-Average answer confidence = 0.5481845
-Combined loss = 13.554465
-
-Q&A metrics for test ./examples/english/story2.english
-Average answer time = 508.5
-Average answer confidence = 0.596314
-Combined loss = 205.274331
 
 Q&A metrics for test ./examples/english/story3.english
 Average answer time = 10.0
 Average answer confidence = 0.9
 Combined loss = 0.9999999999999998
 
+Q&A metrics for test ./examples/english/story2.english
+Average answer time = 506.0
+Average answer confidence = 0.596314
+Combined loss = 204.265116
+
+Q&A metrics for test ./examples/english/story1.english
+Average answer time = 26.0
+Average answer confidence = 0.5481845
+Combined loss = 11.747203
+
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 183.66666666666666
-Average answer confidence = 0.5807873333333333
-Combined loss = 76.99539311111111
+Average answer time = 214.8
+Average answer confidence = 0.6377993999999999
+Combined loss = 77.80068888000002
+
+Q&A answer rate global
+Total questions = 34.0
+Correctly answered ones = 13.0
+Answer ratio = 0.38235294117647056
 
 Now running procedure learning examples for 10K iterations each:
-Pong metrics: Hits=402 misses=182 ratio=0.688356 time=29667
-Pong2 metrics: Hits=176 misses=171 ratio=0.507205 time=15022
-Alien metrics: shots=1597 hits=1365 ratio=0.854728 time=16357
-
-Procedure learning metrics done
+Pong metrics: Hits=441 misses=144 ratio=0.753846 time=29642
+Pong2 metrics: Hits=153 misses=188 ratio=0.448680 time=14999
+Alien metrics: shots=1621 hits=1345 ratio=0.829735 time=16334
 ```
 
 Note: successful tests without metrics are not printed, but if they fail they would appear.
