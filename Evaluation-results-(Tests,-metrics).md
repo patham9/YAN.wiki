@@ -10,8 +10,8 @@ Now running Q&A experiments:
 
 Q&A stress test results for test ./examples/nal/example1.nal
 Total questions = 20.0
-Correctly answered ones = 7.0
-Answer ratio = 2.857142857142857
+Correctly answered ones = 10.0
+Answer ratio = 0.5
 
 Narsese integration tests successful!
 
