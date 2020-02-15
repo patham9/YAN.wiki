@@ -1,7 +1,7 @@
 Current state, master:
 
 ```
-<<YAN Follow test successful goods=555 bads=55 ratio=0.909836
+<<YAN Follow test successful goods=502 bads=2 ratio=0.996032
 
 System tests successful!
 
@@ -20,9 +20,9 @@ Average answer confidence = 0.5481845
 Combined loss = 11.747203
 
 Q&A metrics for test ./examples/english/story2.english
-Average answer time = 528.5
+Average answer time = 530.5
 Average answer confidence = 0.596314
-Combined loss = 213.348051
+Combined loss = 214.15542299999998
 
 Q&A metrics for test ./examples/english/story3.english
 Average answer time = 27.5
@@ -32,9 +32,9 @@ Combined loss = 11.29134875
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 194.0
+Average answer time = 194.66666666666666
 Average answer confidence = 0.577968
-Combined loss = 81.874208
+Combined loss = 82.15556266666665
 
 Q&A answer rate global
 Total questions = 35.0
@@ -42,9 +42,9 @@ Correctly answered ones = 31.0
 Answer ratio = 0.8857142857142857
 
 Now running procedure learning examples for 10K iterations each:
-Pong metrics: Hits=441 misses=144 ratio=0.753846 time=29642
-Pong2 metrics: Hits=153 misses=188 ratio=0.448680 time=14999
-Alien metrics: shots=1621 hits=1345 ratio=0.829735 time=16334
+Pong metrics: Hits=487 misses=98 ratio=0.832479 time=29534
+Pong2 metrics: Hits=149 misses=195 ratio=0.433140 time=14995
+Alien metrics: shots=1820 hits=1745 ratio=0.958791 time=16734
 
 Procedure learning metrics done
 ```
