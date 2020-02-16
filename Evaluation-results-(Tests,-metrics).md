@@ -20,9 +20,9 @@ Average answer confidence = 0.5481845
 Combined loss = 11.747203
 
 Q&A metrics for test ./examples/english/story2.english
-Average answer time = 530.5
+Average answer time = 530.0
 Average answer confidence = 0.596314
-Combined loss = 214.15542299999998
+Combined loss = 213.95358
 
 Q&A metrics for test ./examples/english/story3.english
 Average answer time = 27.5
@@ -32,9 +32,9 @@ Combined loss = 11.29134875
 English integration tests successful!
 
 Q&A metrics global
-Average answer time = 194.66666666666666
+Average answer time = 194.5
 Average answer confidence = 0.577968
-Combined loss = 82.15556266666665
+Combined loss = 82.085224
 
 Q&A answer rate global
 Total questions = 35.0
